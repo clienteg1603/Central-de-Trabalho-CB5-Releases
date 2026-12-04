@@ -2,16 +2,17 @@
   "SchemaVersion": 1,
   "AppId": "central-de-trabalho",
   "Channel": "test",
-  "Version": "0.22.107",
+  "Version": "0.22.108",
   "MinimumUpdaterVersion": "1.0.6",
-  "PackageUrl": "https://raw.githubusercontent.com/clienteg1603/Central-de-Trabalho-CB5-Releases/main/packages/Central-de-Trabalho-v0.22.107.zip",
-  "PackageSha256": "A7DD10100C2A4E69E002A2453E419F969996B622CEBEE4776E1EEE17B3A04033",
-  "PackageSize": 434211,
-  "PackageRoot": "Central-de-Trabalho-v0.22.107",
+  "PackageUrl": "https://raw.githubusercontent.com/clienteg1603/Central-de-Trabalho-CB5-Releases/main/packages/Central-de-Trabalho-v0.22.108.zip",
+  "PackageSha256": "8CE28ECA0469492E238CE0B7D22CB013B1A5B01D7BF0FFDC96F363CE1228CCA0",
+  "PackageSize": 435306,
+  "PackageRoot": "Central-de-Trabalho-v0.22.108",
   "ReleaseNotes": [
-    "TV5: o código TRCTL usa X2 para o cristal em Códigos, Manutenções e ao atualizar somente a mestre.",
-    "Edite a observação das manutenções adicionais do TV5 na aba Códigos. O texto salvo aparece também na aba Manutenções e na TABELA exportada.",
-    "Juntar lotes reconhece o X antigo e X2 para baixar o cristal do saldo a faturar. A mesma peça não baixa o cristal duas vezes.",
-    "Importações Chip1 e Chip2 saem sem bordas, em formato Texto, com Calibri e alinhamento central."
+    "Gerenciador: consolida o ajuste de layout ao trocar de aba, maximizar, restaurar e redimensionar a Central.",
+    "Gerenciador: reaproveita fontes e regiões de desenho e usa pintura com buffer nas páginas, cartões e grades.",
+    "Componentes: navegar entre Saldo, Histórico e Uniões não recarrega as grades; filtros e seleção são preservados.",
+    "Corrige uma variável de layout não inicializada que interrompia silenciosamente o ajuste interno de Componentes.",
+    "Atualizador: os canais empacotados usam os manifestos públicos; preferências antigas migram sem descartar endereços personalizados."
   ]
 }
